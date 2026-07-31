@@ -17,9 +17,12 @@ Streaming fraud detection: synthetic transactions to Redpanda to Spark Structure
 **[AI Analytics Agent](https://github.com/kcodoemena/ai-analytics-agent)**
 A natural-language analytics agent over the lakehouse. Schema-grounded SQL generation, safety guardrails, and a real evaluation harness that reports accuracy.
 
+**[Fintech Data Vault](https://github.com/kcodoemena/fintech-data-vault)**
+Data Vault 2.0 warehouse for synthetic financial transactions. Hubs, links, satellites, computed fraud scoring satellite, PIT tables, and gold marts with enforced dbt contracts. 184 tests passing.
+
 ## Tech I work with
 
-**Data engineering**: SQL, Python, dbt, Spark / PySpark, ETL / ELT, dimensional modelling, medallion architecture
+**Data engineering**: SQL, Python, dbt, Spark / PySpark, ETL / ELT, dimensional modelling, Data Vault 2.0, medallion architecture
 **Warehouses & platforms**: Snowflake, Microsoft Fabric, Databricks, Azure SQL, DuckDB, BigQuery
 **Streaming & orchestration**: Kafka / Redpanda, Spark Structured Streaming, Airflow
 **BI & semantic**: Power BI, semantic layers, executive dashboards, data storytelling
